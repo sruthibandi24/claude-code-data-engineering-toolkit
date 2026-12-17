@@ -1,0 +1,6 @@
+order_id,customer_id,amount,status
+1001,C1,25.00,shipped
+1002,C2,40.50,shipped
+1003,C3,,pending
+1004,C1,12.00,shipped
+1004,C1,12.00,shipped

@@ -1,0 +1,2 @@
+order_id,customer_id,status,amount,channel
+1001,C1,shipped,25.00,web

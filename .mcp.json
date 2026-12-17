@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "data-quality": {
+      "command": "python3",
+      "args": ["mcp_server/dq_server.py"]
+    }
+  }
+}
