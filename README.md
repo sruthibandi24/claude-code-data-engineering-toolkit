@@ -19,7 +19,7 @@ A small, working Claude Code setup for data engineering work on Databricks and S
 ## Setup
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/sruthibandi24/claude-code-data-engineering-toolkit.git
 cd claude-code-data-engineering-toolkit
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
